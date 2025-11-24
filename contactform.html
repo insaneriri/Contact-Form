@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="contactform.css"/>
+  </head>
+  <body>
+
+    <div class="container">
+      <div class="capybara-section">
+        <img src="capybrew-logo.jpg" alt="Cute Capybara" class="capybara-img"/>
+        <h2>Write your thoughts!</h2>
+        <p>We'd love to hear from you. Send us a message!</p>
+      </div>
+
+      <div class="form-section">
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input id="name" type="text" placeholder="Enter your name"/><br> <br>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input id="email" type="text" placeholder="Enter your email address"/><br> <br>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <input id="message" type="text" placeholder="What would you like to say?"/><br> <br>
+          </div>
+
+          <button onclick="showMessage()" class="submit-button">Send to Capybrew</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+
+    </div>
+    <script src="javascriptcontactform.js"></script>
+  </body>
+</html>
